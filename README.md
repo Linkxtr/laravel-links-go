@@ -1,7 +1,6 @@
 # laravel-links-go
 
 [![Go Reference](https://pkg.go.dev/badge/github.com/Linkxtr/laravel-links-go.svg)](https://pkg.go.dev/github.com/Linkxtr/laravel-links-go)
-[![Go Report Card](https://goreportcard.com/badge/github.com/Linkxtr/laravel-links-go)](https://goreportcard.com/report/github.com/Linkxtr/laravel-links-go)
 [![GitHub Release](https://img.shields.io/github/v/release/Linkxtr/laravel-links-go)](https://github.com/Linkxtr/laravel-links-go/releases)
 [![Go Version](https://img.shields.io/github/go-mod/go-version/Linkxtr/laravel-links-go/1.x)](go.mod)
 [![License](https://img.shields.io/github/license/Linkxtr/laravel-links-go)](LICENSE)
