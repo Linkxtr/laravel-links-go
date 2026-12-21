@@ -1,6 +1,6 @@
 # laravel-links-go
 
-A clean, modern, pure-Go headless short-link, retargeting pixel bridge, and funnel analytics engine for **Go** and **Laravel for Go** (`go.laravel.com`), engineered with full behavioral parity to [`linkxtr/laravel-links`](https://github.com/Linkxtr/laravel-links) and [`SPEC.md`](https://github.com/Linkxtr/laravel-links/blob/main/SPEC.md).
+A clean, modern, pure-Go headless short-link, retargeting pixel bridge, and funnel analytics engine for **Go** and **Laravel for Go** (`go.laravel.com`), engineered with full behavioral parity to [`linkxtr/laravel-links`](https://github.com/Linkxtr/laravel-links) and [`SPEC.md`](https://github.com/Linkxtr/laravel-links/blob/1.x/SPEC.md).
 
 - **100% Pure Go (`CGO_ENABLED=0`)**: Zero CGo, tested with `modernc.org/sqlite` and standard `database/sql` drivers.
 - **All 5 Laravel SQL Backends (`SQLDialect` + `SQLSchema` + `SQLStore`)**: Dialect-accurate 5-table DDL migrations, parameter rebinding (`?`, `$1`, `@p1`), date truncation, composite analytics indexes, optional `tenant_id` scoping, and `owner_type`/`owner_id` across **SQLite**, **MySQL**, **MariaDB**, **PostgreSQL**, and **SQL Server**.
@@ -17,7 +17,7 @@ A clean, modern, pure-Go headless short-link, retargeting pixel bridge, and funn
 ## Installation
 
 ```bash
-go get github.com/Linkxtr/laravel-links-go@v0.1.0
+go get github.com/Linkxtr/laravel-links-go@v1.0.0
 ```
 
 ---
