@@ -4,7 +4,7 @@ go 1.27.4
 
 require (
 	github.com/google/uuid v1.6.0
-	go.laravel.com v0.3.0
+	go.laravel.com v0.4.0
 	golang.org/x/crypto v0.62.0
 	modernc.org/sqlite v1.64.0
 )
